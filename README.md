@@ -1,70 +1,114 @@
-# Getting Started with Create React App
-
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
-## Available Scripts
-
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+  # 🚀 Crypto Price Dashboard
+  
+  A **real-time cryptocurrency price dashboard** built with **React** that displays live market data using public APIs.  
+  The application features a premium FinTech-style UI and is fully deployed on Netlify.
+  
+  🌐 **Live Demo:**  
+  👉 https://crypto-pricedashboard.netlify.app/
+  
+  ---
+  
+  ## ✨ Features
+  
+  - 📈 Live cryptocurrency prices (Bitcoin, Ethereum, Solana)
+  - 🔄 Auto-refresh of real-time data
+  - 💱 Currency toggle (USD / INR)
+  - 📊 7-day Bitcoin price chart
+  - 🎨 Premium dark UI with glassmorphism design
+  - 📱 Fully responsive for all devices
+  - 🚀 Deployed on Netlify
+  
+  ---
+  
+  ## 🛠 Tech Stack
+  
+  - **Frontend:** React.js (Hooks)
+  - **Language:** JavaScript (ES6+)
+  - **Charts:** Chart.js + react-chartjs-2
+  - **API:** CoinGecko Public API
+  - **Styling:** CSS (FinTech-style UI)
+  - **Deployment:** Netlify
+  
+  ---
+  
+  ## 📸 Screenshots
+  
+  <img width="1888" height="932" alt="image" src="https://github.com/user-attachments/assets/c843f748-b2f9-4163-bb1f-550862829d4b" />
+  
+  
+  Example:
+  - Dashboard overview
+  - Crypto cards section
+  - Bitcoin price chart
+  
+  ---
+  
+  ## ⚙️ Installation & Setup
+  
+  Follow these steps to run the project locally:
+  
+  ```bash
+  # Clone the repository
+  git clone https://github.com/Muthuprabhu2003/crypto-price-dashboard.git
+  
+  # Navigate into the project folder
+  cd crypto-price-dashboard
+  
+  # Install dependencies
+  npm install
+  
+  ---
+  
+   The app will run at:
+  👉 http://localhost:3000
+  
+  ---
+  # Start the development server
+  npm start
+  
+  
+  ##📦 Build for Production
+  npm run build
+  
+  
+  This creates an optimized production build in the build/ folder
+  
+  
+  🌍 Deployment
+  
+  The project is deployed using Netlify with GitHub CI/CD integration.
+  
+  Live URL:
+  👉 https://crypto-pricedashboard.netlify.app/
+  
+  🧠 What I Learned
+  
+  Managing real-time API data in React
+  
+  Handling React Hooks (useState, useEffect, useCallback)
+  
+  Visualizing data using charts
+  
+  Debugging React version and dependency issues
+  
+  Deploying a React SPA with Netlify
+  
+  Designing a premium UI with pure CSS
+  
+  👨‍💻 Author
+  
+  Muthu Prabhu
+  ReactJS Developer
+  
+  GitHub: https://github.com/Muthuprabhu2003
+  
+  LinkedIn: https://www.linkedin.com/in/muthu-prabhu
+  
+  ⭐ Feedback
+  
+  If you like this project, feel free to ⭐ the repository
+  and share your feedback or suggestions!
+  
+  
+  ---
+  
