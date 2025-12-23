@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useCallback } from "react";
 import CryptoCard from "../components/CryptoCard";
 import PriceChart from "../components/PriceChart";
 
@@ -9,7 +9,7 @@ const Dashboard = () => {
   const [chartData, setChartData] = useState([]);
 
   // Fetch live prices
-  const fetchCrypto = async () => {
+  const fetchCrypto = useCallback(async () => {
     try {
       setLoading(true);
       const res = await fetch(
@@ -22,10 +22,10 @@ const Dashboard = () => {
       console.error("Crypto API error", err);
       setLoading(false);
     }
-  };
+  }, [currency]);
 
-  // Fetch BTC chart (7 days)
-  const fetchChartData = async () => {
+  // Fetch BTC chart
+  const fetchChartData = useCallback(async () => {
     const res = await fetch(
       `https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=${currency}&days=7`
     );
@@ -37,19 +37,21 @@ const Dashboard = () => {
     }));
 
     setChartData(formatted);
-  };
+  }, [currency]);
 
   useEffect(() => {
     fetchCrypto();
     fetchChartData();
+
     const interval = setInterval(fetchCrypto, 30000);
     return () => clearInterval(interval);
-  }, [currency]);
+  }, [fetchCrypto, fetchChartData]);
 
   return (
     <div className="container">
       <header className="header">
         <h1>📊 Crypto Price Dashboard</h1>
+
         <div className="controls">
           <button
             className={currency === "usd" ? "active" : ""}
